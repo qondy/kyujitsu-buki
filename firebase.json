@@ -1,6 +1,7 @@
 {
   "firestore": {
     "rules": "firestore.rules",
-    "database": "(default)"
+    "database": "(default)",
+    "location": "asia-northeast1"
   }
 }
