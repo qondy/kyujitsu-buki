@@ -1,15 +1,15 @@
-// Colors — ネフライト（OGPサムネイルと統一）
-$color-bg: #f4faf6;
+// Colors — ポメグラネイト（OGPサムネイルと統一）
+$color-bg: #fdf6f5;
 $color-surface: #ffffff;
-$color-surface-2: #e8f5ed;
-$color-surface-3: #d4ecdd;
-$color-primary: #27ae60;
-$color-primary-hover: #229954;
-$color-primary-ink: #1e8449; // 白地の上で文字として使う濃い緑（コントラスト確保）
+$color-surface-2: #f9e7e5;
+$color-surface-3: #f2d3cf;
+$color-primary: #c0392b;
+$color-primary-hover: #a93226;
+$color-primary-ink: #922b21; // 白地の上で文字として使う濃い赤（コントラスト確保）
 $color-danger: #dc2626;
-$color-text: #1d241f;
-$color-text-muted: #5b6b61;
-$color-border: #dcefe3;
+$color-text: #2a1d1b;
+$color-text-muted: #6e5a57;
+$color-border: #f1dcd9;
 
 // 状態の色（primaryには追従させない）
 $color-status-candidate: #2f7fc1; // 候補
